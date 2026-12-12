@@ -1,0 +1,4 @@
+# Send only what the Dockerfile copies; everything else stays out of the build context.
+*
+!Plugins/
+!docker-entrypoint.sh
